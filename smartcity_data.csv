@@ -1,0 +1,31 @@
+City,State,Zone,Population_L,Traffic_Index,AQI,Safety_Score,Green_Cover_%,Digital_Index,Month,Quarter
+Mumbai,Maharashtra,West,2050,85,142,72,18,88,Jan,Q1
+Delhi,Delhi,North,1900,92,198,58,12,82,Jan,Q1
+Bangalore,Karnataka,South,1200,78,95,76,28,95,Jan,Q1
+Chennai,Tamil Nadu,South,980,65,88,78,22,85,Jan,Q1
+Hyderabad,Telangana,South,1050,70,102,74,25,90,Jan,Q1
+Pune,Maharashtra,West,680,62,110,80,30,88,Feb,Q1
+Kolkata,West Bengal,East,980,80,168,64,15,72,Feb,Q1
+Ahmedabad,Gujarat,West,820,58,125,70,20,80,Feb,Q1
+Jaipur,Rajasthan,North,650,55,148,72,16,75,Feb,Q1
+Lucknow,UP,North,580,60,185,62,14,68,Feb,Q1
+Mumbai,Maharashtra,West,2050,88,155,73,18,89,Mar,Q1
+Delhi,Delhi,North,1900,95,210,57,12,83,Mar,Q1
+Bangalore,Karnataka,South,1200,80,92,77,29,96,Mar,Q1
+Chennai,Tamil Nadu,South,980,68,85,79,23,86,Mar,Q1
+Hyderabad,Telangana,South,1050,72,98,75,26,91,Mar,Q1
+Pune,Maharashtra,West,680,65,105,81,31,89,Apr,Q2
+Kolkata,West Bengal,East,980,82,172,63,15,73,Apr,Q2
+Ahmedabad,Gujarat,West,820,60,130,71,20,81,Apr,Q2
+Jaipur,Rajasthan,North,650,58,155,71,16,76,Apr,Q2
+Lucknow,UP,North,580,63,190,61,14,69,Apr,Q2
+Mumbai,Maharashtra,West,2050,82,138,74,19,90,May,Q2
+Delhi,Delhi,North,1900,89,188,59,13,84,May,Q2
+Bangalore,Karnataka,South,1200,76,90,78,30,97,May,Q2
+Chennai,Tamil Nadu,South,980,64,82,80,24,87,May,Q2
+Hyderabad,Telangana,South,1050,69,95,76,27,92,May,Q2
+Pune,Maharashtra,West,680,60,100,82,32,90,Jun,Q2
+Kolkata,West Bengal,East,980,79,162,65,16,74,Jun,Q2
+Ahmedabad,Gujarat,West,820,57,122,72,21,82,Jun,Q2
+Jaipur,Rajasthan,North,650,56,142,73,17,77,Jun,Q2
+Lucknow,UP,North,580,61,178,63,15,70,Jun,Q2
